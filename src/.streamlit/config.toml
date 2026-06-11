@@ -1,0 +1,6 @@
+[theme]
+primaryColor = "#d4a373"          # Muted Gold/Tan
+backgroundColor = "#fffaf5"       # Warm Off-White
+secondaryBackgroundColor = "#f7ede2" # Soft Cream
+textColor = "#5b4a44"             # Deep Espresso (Readable)
+font = "serif"                    # Classy Typography
